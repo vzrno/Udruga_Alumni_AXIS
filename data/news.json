@@ -1,5 +1,33 @@
 [
   {
+    "id": 15,
+    "slug": {
+      "hr": "smotra-sveucilista-u-splitu-2026",
+      "en": "university-of-split-fair-2026"
+    },
+    "date": "2026-12-05",
+    "image": "images/udruga/znacka-tamna.webp",
+    "url": "https://www.unist.hr/smotra-sveucilista-2026/22954",
+    "title": {
+      "hr": "Smotra Sveučilišta u Splitu od 7. do 11. prosinca",
+      "en": "University of Split Fair from 7 to 11 December"
+    },
+    "tags": {
+      "hr": [
+        "Smotra Sveučilišta",
+        "budući studenti"
+      ],
+      "en": [
+        "University Fair",
+        "future students"
+      ]
+    },
+    "description": {
+      "hr": "Od 7. do 11. prosinca 2026. na splitskom sveučilišnom kampusu održava se Smotra Sveučilišta u Splitu, središnje događanje na kojem maturanti i budući studenti mogu saznati sve o studijskim programima, uvjetima upisa i studentskom životu u Splitu.\n\nSredišnji dan je ponedjeljak, 7. prosinca, od 11 do 17 sati u auli Ekonomskog fakulteta. Tada se predstavljaju sve sastavnice Sveučilišta, među njima i Sveučilišni odjel za stručne studije, kao i Studentski centar, Radio Kampus, Sveučilišna knjižnica i Studentski zbor. Od 8. do 11. prosinca slijede pojedinačna predstavljanja sastavnica, a program uključuje i panele o sportu, Erasmus+ razmjeni i znanosti te profesionalno savjetovanje pri odabiru studija.\n\nNa Smotri sudjeluje i Udruga Alumni AXIS Split. Pozivamo maturante koji razmišljaju o stručnim studijima elektrotehnike, računarstva, strojarstva, računovodstva i financija ili menadžmenta trgovine i turizma da dođu i porazgovaraju s nama.\n\nViše o Smotri i cijeli program na stranici Sveučilišta u Splitu: https://www.unist.hr/smotra-sveucilista-2026/22954",
+      "en": "From 7 to 11 December 2026, the University of Split campus hosts the University of Split Fair, the main event where final-year pupils and future students can find out about study programmes, admission requirements and student life in Split.\n\nThe central day is Monday, 7 December, from 11:00 to 17:00 in the Faculty of Economics hall. All University units present themselves, including the University Department of Professional Studies, together with the Student Centre, Radio Kampus, the University Library and the Student Council. Individual presentations follow from 8 to 11 December, and the programme also includes panels on sport, Erasmus+ exchange and research, as well as professional guidance on choosing a programme.\n\nAlumni AXIS Split is also taking part in the Fair. Pupils considering professional programmes in electrical engineering, computing, mechanical engineering, accounting and finance or trade and tourism management are welcome to come and talk to us.\n\nMore about the Fair and the full programme on the University of Split website: https://www.unist.hr/smotra-sveucilista-2026/22954"
+    }
+  },
+  {
     "id": 14,
     "slug": {
       "hr": "odrzan-okrugli-stol-buducnost-studija-racunovodstva-financija",

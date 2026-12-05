@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Alumni AXIS Split//Web//HR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:event-5@alumniaxis-st.hr
+DTSTAMP:20261207T000000Z
+DTSTART:20261207T100000Z
+DTEND:20261207T160000Z
+SUMMARY:University of Split Fair 2026
+LOCATION:Split\, campus\, Faculty of Economics hall
+DESCRIPTION:The central day of the University of Split Fair\, aimed mainly 
+ at final-year secondary school pupils and future students. In the Faculty 
+ of Economics hall\, all faculties\, departments\, independent programmes a
+ nd the Arts Academy present themselves\, including the University Departme
+ nt of Professional Studies\, along with the Student Centre\, Radio Kampus\
+ , the University Library and the Student Council. Alumni AXIS Split is als
+ o taking part. Individual presentations of the constituent units follow…
+ \n\nhttps://alumniaxis-st.hr/en/events/university-of-split-fair-2026.html
+URL:https://alumniaxis-st.hr/en/events/university-of-split-fair-2026.html
+END:VEVENT
+END:VCALENDAR

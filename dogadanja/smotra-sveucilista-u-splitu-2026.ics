@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Alumni AXIS Split//Web//HR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:event-5@alumniaxis-st.hr
+DTSTAMP:20261207T000000Z
+DTSTART:20261207T100000Z
+DTEND:20261207T160000Z
+SUMMARY:Smotra Sveučilišta u Splitu 2026.
+LOCATION:Split\, kampus\, aula Ekonomskog fakulteta
+DESCRIPTION:Središnji dan Smotre Sveučilišta u Splitu\, namijenjene pona
+ jprije maturantima i budućim studentima. U auli Ekonomskog fakulteta pred
+ stavljaju se svi fakulteti\, odjeli\, samostalni studiji i Umjetnička aka
+ demija\, uključujući Sveučilišni odjel za stručne studije\, te Studen
+ tski centar\, Radio Kampus\, Sveučilišna knjižnica i Studentski zbor. N
+ a Smotri sudjeluje i Udruga Alumni AXIS Split. Od 8. do 11. prosinca slije
+ de pojedinačna predstavljanja sastavnica.\n\nhttps://alumniaxis-st.hr/dog
+ adanja/smotra-sveucilista-u-splitu-2026.html
+URL:https://alumniaxis-st.hr/dogadanja/smotra-sveucilista-u-splitu-2026.htm
+ l
+END:VEVENT
+END:VCALENDAR

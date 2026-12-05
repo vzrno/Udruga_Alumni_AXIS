@@ -1,5 +1,43 @@
 [
   {
+    "id": 5,
+    "slug": {
+      "hr": "smotra-sveucilista-u-splitu-2026",
+      "en": "university-of-split-fair-2026"
+    },
+    "date": "2026-12-07",
+    "time": "11:00",
+    "endTime": "17:00",
+    "image": "images/udruga/znacka-tamna.webp",
+    "url": "https://www.unist.hr/smotra-sveucilista-2026/22954",
+    "title": {
+      "hr": "Smotra Sveučilišta u Splitu 2026.",
+      "en": "University of Split Fair 2026"
+    },
+    "location": {
+      "hr": "Split, kampus, aula Ekonomskog fakulteta",
+      "en": "Split, campus, Faculty of Economics hall"
+    },
+    "description": {
+      "hr": "Središnji dan Smotre Sveučilišta u Splitu, namijenjene ponajprije maturantima i budućim studentima. U auli Ekonomskog fakulteta predstavljaju se svi fakulteti, odjeli, samostalni studiji i Umjetnička akademija, uključujući Sveučilišni odjel za stručne studije, te Studentski centar, Radio Kampus, Sveučilišna knjižnica i Studentski zbor. Na Smotri sudjeluje i Udruga Alumni AXIS Split. Od 8. do 11. prosinca slijede pojedinačna predstavljanja sastavnica.",
+      "en": "The central day of the University of Split Fair, aimed mainly at final-year secondary school pupils and future students. In the Faculty of Economics hall, all faculties, departments, independent programmes and the Arts Academy present themselves, including the University Department of Professional Studies, along with the Student Centre, Radio Kampus, the University Library and the Student Council. Alumni AXIS Split is also taking part. Individual presentations of the constituent units follow from 8 to 11 December."
+    },
+    "highlights": {
+      "hr": [
+        "Predstavljanje svih sastavnica Sveučilišta na jednom mjestu",
+        "Studijski programi, uvjeti upisa i studentski standard",
+        "Paneli o sportu, Erasmus+ razmjeni i znanosti",
+        "Profesionalno savjetovanje pri odabiru studija"
+      ],
+      "en": [
+        "All University units presented in one place",
+        "Study programmes, admission and student life",
+        "Panels on sport, Erasmus+ exchange and research",
+        "Professional guidance on choosing a programme"
+      ]
+    }
+  },
+  {
     "id": 4,
     "slug": {
       "hr": "okrugli-stol-buducnost-studija-racunovodstva-financija",
