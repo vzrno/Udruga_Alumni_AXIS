@@ -1,65 +1,94 @@
 [
   {
-  "id": 12,
-  "slug": {
-    "hr": "odrzana-akcija-darivanja-krvi-2026",
-    "en": "blood-donation-drive-2026-held"
+    "id": 13,
+    "slug": {
+      "hr": "zapoceo-projekt-cekap-centar-karijera-prakse",
+      "en": "cekap-careers-internships-centre-project-launched"
+    },
+    "date": "2026-12-05",
+    "image": "images/udruga/fakultet.webp",
+    "title": {
+      "hr": "Započeo projekt CeKaP – Centar karijera i prakse",
+      "en": "CeKaP – Careers and Internships Centre project launched"
+    },
+    "tags": {
+      "hr": [
+        "projekt",
+        "stručna praksa",
+        "karijere"
+      ],
+      "en": [
+        "project",
+        "internships",
+        "careers"
+      ]
+    },
+    "description": {
+      "hr": "Sveučilišni odjel za stručne studije započeo je provedbu projekta CeKaP – Centar karijera i prakse. Nositelj projekta je Sveučilište u Splitu, a provodi ga Odjel. Projekt traje 36 mjeseci i financira se u okviru Programa Učinkoviti ljudski potencijali 2021. – 2027., iz Europskog socijalnog fonda plus (85 %) i državnog proračuna (15 %). Ukupni prihvatljivi troškovi iznose 378.728,91 eura.\n\nCilj projekta je sustavno unaprijediti stručnu praksu i olakšati studentima prijelaz sa studija na tržište rada. Tijekom provedbe organizirat će se 865 stručnih praksi kod poslodavaca za studente svih prijediplomskih i diplomskih studija Odjela, uz dvojno mentorstvo (mentor kod poslodavca i nastavnik s Odjela) i redovite evaluacije prakse na svakom studiju.\n\nNa Odjelu se osniva Ured za karijere, koji će studentima pružati karijerno savjetovanje i radionice, poput pripreme za razgovor za posao. Planirani su i Tjedan struke, networking zona s partnerskim tvrtkama, Career Speed Dating te projekt Plan Start u suradnji s Hrvatskom gospodarskom komorom.\n\nZa alumnije su posebno zanimljiva alumni događanja: panel rasprava „Karijera nakon studiranja”, networking „Umjetna inteligencija i tržište rada”, serija predavanja „I ja sam bio student Odjela!” te okrugli stol odsjeka o usklađivanju studija s potrebama tržišta rada. Na njima bivši studenti dijele iskustva sa sadašnjima i povezuju ih s poslodavcima.\n\nUdruga Alumni AXIS Split nije partner na projektu, ali će o njegovim aktivnostima redovito obavještavati članove na ovoj stranici.\n\nProjekt je sufinancirala Europska unija iz Europskog socijalnog fonda plus.",
+      "en": "The University Department of Professional Studies has started the CeKaP – Careers and Internships Centre project. The project holder is the University of Split, and the Department carries it out. It runs for 36 months and is funded under the Efficient Human Resources Programme 2021–2027, by the European Social Fund Plus (85%) and the Croatian state budget (15%). Total eligible costs amount to EUR 378,728.91.\n\nThe project aims to improve professional internships systematically and make it easier for students to move from university into work. Over its course, 865 internships with employers will be organised for students of all the Department's undergraduate and graduate programmes, with dual mentoring (a mentor at the employer and a teacher at the Department) and regular evaluation of internships on every programme.\n\nThe Department is setting up a Careers Office that will offer students career guidance and workshops, such as preparing for a job interview. Also planned are a Professional Week, a networking zone with partner companies, Career Speed Dating and the Plan Start project with the Croatian Chamber of Economy.\n\nOf particular interest to alumni are the alumni events: the panel discussion “Careers after studying”, a networking event on “Artificial intelligence and the labour market”, a lecture series “I was a student of the Department too!” and a round table on aligning programmes with the needs of the labour market. At these events former students share their experience with current ones and connect them with employers.\n\nAlumni AXIS Split is not a partner in the project, but will keep members informed about its activities on this website.\n\nThe project is co-financed by the European Union from the European Social Fund Plus."
+    }
   },
-  "date": "2026-10-20",
-  "time": "12:00",
-  "endTime": "15:00",
-  "image": "images/events/akcija-darivanja-krvi-2026.webp",
-  "title": {
-    "hr": "Održana akcija dobrovoljnog darivanja krvi na Odjelu",
-    "en": "Voluntary blood donation drive held at the Department"
-  },
-  "location": {
-    "hr": "Split, Kopilica 21, dvorana 110",
-    "en": "Split, Kopilica 21, room 110"
-  },
-  "tags": {
-    "hr": [
-      "humanitarno",
-      "darivanje krvi"
-    ],
-    "en": [
-      "charity",
-      "blood donation"
-    ]
-  },
-  "description": {
-    "hr": "U utorak, 20. listopada 2026., na Sveučilišnom odjelu za stručne studije održana je akcija dobrovoljnog darivanja krvi. Organizirali su je Gradsko društvo Crvenog križa Split i Odjel, uz potporu Udruge Alumni AXIS Split i Studentskog zbora Odjela.\n\nAkciji su pristupile 23 osobe, 14 muškaraca i 9 žena, među kojima studenti, djelatnici i alumniji Odjela. Krv je darovalo njih 15, a osmero ovaj put nije moglo darivati jer o tome na licu mjesta odlučuje liječnik. Budući da jedna darovana doza, razdvojena na sastojke, može pomoći do trojici bolesnika, darovana krv mogla bi pomoći i do 45 osoba.\n\nO akciji je izvijestio i HRT u središnjem Dnevniku u 19 sati.\n\nZahvaljujemo svima koji su se odazvali, i onima koji su darovali krv i onima koji su došli s tom namjerom, kao i Gradskom društvu Crvenog križa Split na suradnji. Vidimo se na sljedećoj akciji!",
-    "en": "On Tuesday, 20 October 2026, the University Department of Professional Studies hosted a voluntary blood donation drive. It was organised by the Split branch of the Croatian Red Cross and the Department, with the support of Alumni AXIS Split and the Department's Student Council.\n\n23 people came, 14 men and 9 women, including students, staff and alumni of the Department. 15 of them donated blood, while eight could not donate this time, as a doctor decides on site who is able to give blood. Since a single donation, separated into its components, can help up to three patients, the blood donated could help as many as 45 people.\n\nThe drive was also covered by Croatian Radiotelevision (HRT) in its main 7 pm evening news.\n\nWe thank everyone who came, both those who donated and those who came intending to, and the Split branch of the Croatian Red Cross for their cooperation. See you at the next drive!"
-  }
-},
   {
-  "id": 11,
-  "slug": {
-    "hr": "eurograduate-2026-istrazivanje-diplomiranih",
-    "en": "eurograduate-2026-graduate-survey"
+    "id": 12,
+    "slug": {
+      "hr": "odrzana-akcija-darivanja-krvi-2026",
+      "en": "blood-donation-drive-2026-held"
+    },
+    "date": "2026-10-20",
+    "time": "12:00",
+    "endTime": "15:00",
+    "image": "images/events/akcija-darivanja-krvi-2026.webp",
+    "title": {
+      "hr": "Održana akcija dobrovoljnog darivanja krvi na Odjelu",
+      "en": "Voluntary blood donation drive held at the Department"
+    },
+    "location": {
+      "hr": "Split, Kopilica 21, dvorana 110",
+      "en": "Split, Kopilica 21, room 110"
+    },
+    "tags": {
+      "hr": [
+        "humanitarno",
+        "darivanje krvi"
+      ],
+      "en": [
+        "charity",
+        "blood donation"
+      ]
+    },
+    "description": {
+      "hr": "U utorak, 20. listopada 2026., na Sveučilišnom odjelu za stručne studije održana je akcija dobrovoljnog darivanja krvi. Organizirali su je Gradsko društvo Crvenog križa Split i Odjel, uz potporu Udruge Alumni AXIS Split i Studentskog zbora Odjela.\n\nAkciji su pristupile 23 osobe, 14 muškaraca i 9 žena, među kojima studenti, djelatnici i alumniji Odjela. Krv je darovalo njih 15, a osmero ovaj put nije moglo darivati jer o tome na licu mjesta odlučuje liječnik. Budući da jedna darovana doza, razdvojena na sastojke, može pomoći do trojici bolesnika, darovana krv mogla bi pomoći i do 45 osoba.\n\nO akciji je izvijestio i HRT u središnjem Dnevniku u 19 sati.\n\nZahvaljujemo svima koji su se odazvali, i onima koji su darovali krv i onima koji su došli s tom namjerom, kao i Gradskom društvu Crvenog križa Split na suradnji. Vidimo se na sljedećoj akciji!",
+      "en": "On Tuesday, 20 October 2026, the University Department of Professional Studies hosted a voluntary blood donation drive. It was organised by the Split branch of the Croatian Red Cross and the Department, with the support of Alumni AXIS Split and the Department's Student Council.\n\n23 people came, 14 men and 9 women, including students, staff and alumni of the Department. 15 of them donated blood, while eight could not donate this time, as a doctor decides on site who is able to give blood. Since a single donation, separated into its components, can help up to three patients, the blood donated could help as many as 45 people.\n\nThe drive was also covered by Croatian Radiotelevision (HRT) in its main 7 pm evening news.\n\nWe thank everyone who came, both those who donated and those who came intending to, and the Split branch of the Croatian Red Cross for their cooperation. See you at the next drive!"
+    }
   },
-  "date": "2026-11-25",
-  "image": "images/udruga/znacka-tamna.webp",
-  "url": "https://www.eurograduate.hr",
-  "title": {
-    "hr": "EUROGRADUATE 2026: poziv diplomiranima iz 2025. i 2020./21. na sudjelovanje u istraživanju",
-    "en": "EUROGRADUATE 2026: graduates of 2025 and 2020/21 invited to take part in the survey"
+  {
+    "id": 11,
+    "slug": {
+      "hr": "eurograduate-2026-istrazivanje-diplomiranih",
+      "en": "eurograduate-2026-graduate-survey"
+    },
+    "date": "2026-11-25",
+    "image": "images/udruga/znacka-tamna.webp",
+    "url": "https://www.eurograduate.hr",
+    "title": {
+      "hr": "EUROGRADUATE 2026: poziv diplomiranima iz 2025. i 2020./21. na sudjelovanje u istraživanju",
+      "en": "EUROGRADUATE 2026: graduates of 2025 and 2020/21 invited to take part in the survey"
+    },
+    "tags": {
+      "hr": [
+        "istraživanje",
+        "alumni"
+      ],
+      "en": [
+        "survey",
+        "alumni"
+      ]
+    },
+    "description": {
+      "hr": "Ministarstvo znanosti, obrazovanja i mladih obavijestilo je visoka učilišta da je Hrvatska i ove godine uključena u EUROGRADUATE 2026, europsko istraživanje o tome kako diplomirani započinju karijeru. Istraživanje je dio Europskog opservatorija za visoko obrazovanje i financira se iz programa Erasmus+, a anketu u Hrvatskoj provodi Institut za društvena istraživanja u Zagrebu (IDIZ).\n\nOvogodišnji ciklus obuhvaća osobe koje su prijediplomski ili diplomski studij završile 2025. godine ili akademske godine 2020./2021. Pozivi na sudjelovanje poslani su sredinom studenoga na privatne adrese e-pošte (izvan domene visokog učilišta) upisane u središnju evidenciju studenata, odnosno dostavljene za istraživanje EUROGRADUATE 2022.\n\nAko ste ovih dana dobili takav poziv, riječ je o legitimnom pozivu na važno europsko istraživanje. Anketi se pristupa isključivo putem osobne poveznice priložene uz poziv. Ako koristite Gmail, poziv i podsjetnike vjerojatno ćete pronaći u kartici Novosti (Updates).\n\nPozivamo naše alumnije iz tih generacija da se odazovu. Što više diplomiranih s Odjela sudjeluje, to će slika o zapošljavanju i karijerama nakon naših studija biti pouzdanija, a ti podaci koriste i Odjelu i budućim studentima. Više o istraživanju na www.eurograduate.hr.",
+      "en": "The Ministry of Science, Education and Youth has informed higher education institutions that Croatia is again taking part in EUROGRADUATE 2026, a European survey on how graduates start their careers. The survey is part of the European Higher Education Sector Observatory and is funded by Erasmus+; in Croatia it is carried out by the Institute for Social Research in Zagreb (IDIZ).\n\nThis cycle covers people who completed an undergraduate or graduate programme in 2025 or in the 2020/21 academic year. Invitations were sent in mid-November to private email addresses (outside the institution's domain) recorded in the central student register or provided for the EUROGRADUATE 2022 survey.\n\nIf you have received such an invitation recently, it is a legitimate invitation to an important European survey. The questionnaire can only be opened through the personal link included in the invitation. If you use Gmail, the invitation and reminders are probably in the Updates tab.\n\nWe encourage our alumni from these graduation years to take part. The more Department graduates respond, the more reliable the picture of employment and careers after our programmes will be, and that information helps both the Department and future students. More about the survey at www.eurograduate.hr."
+    }
   },
-  "tags": {
-    "hr": [
-      "istraživanje",
-      "alumni"
-    ],
-    "en": [
-      "survey",
-      "alumni"
-    ]
-  },
-  "description": {
-    "hr": "Ministarstvo znanosti, obrazovanja i mladih obavijestilo je visoka učilišta da je Hrvatska i ove godine uključena u EUROGRADUATE 2026, europsko istraživanje o tome kako diplomirani započinju karijeru. Istraživanje je dio Europskog opservatorija za visoko obrazovanje i financira se iz programa Erasmus+, a anketu u Hrvatskoj provodi Institut za društvena istraživanja u Zagrebu (IDIZ).\n\nOvogodišnji ciklus obuhvaća osobe koje su prijediplomski ili diplomski studij završile 2025. godine ili akademske godine 2020./2021. Pozivi na sudjelovanje poslani su sredinom studenoga na privatne adrese e-pošte (izvan domene visokog učilišta) upisane u središnju evidenciju studenata, odnosno dostavljene za istraživanje EUROGRADUATE 2022.\n\nAko ste ovih dana dobili takav poziv, riječ je o legitimnom pozivu na važno europsko istraživanje. Anketi se pristupa isključivo putem osobne poveznice priložene uz poziv. Ako koristite Gmail, poziv i podsjetnike vjerojatno ćete pronaći u kartici Novosti (Updates).\n\nPozivamo naše alumnije iz tih generacija da se odazovu. Što više diplomiranih s Odjela sudjeluje, to će slika o zapošljavanju i karijerama nakon naših studija biti pouzdanija, a ti podaci koriste i Odjelu i budućim studentima. Više o istraživanju na www.eurograduate.hr.",
-    "en": "The Ministry of Science, Education and Youth has informed higher education institutions that Croatia is again taking part in EUROGRADUATE 2026, a European survey on how graduates start their careers. The survey is part of the European Higher Education Sector Observatory and is funded by Erasmus+; in Croatia it is carried out by the Institute for Social Research in Zagreb (IDIZ).\n\nThis cycle covers people who completed an undergraduate or graduate programme in 2025 or in the 2020/21 academic year. Invitations were sent in mid-November to private email addresses (outside the institution's domain) recorded in the central student register or provided for the EUROGRADUATE 2022 survey.\n\nIf you have received such an invitation recently, it is a legitimate invitation to an important European survey. The questionnaire can only be opened through the personal link included in the invitation. If you use Gmail, the invitation and reminders are probably in the Updates tab.\n\nWe encourage our alumni from these graduation years to take part. The more Department graduates respond, the more reliable the picture of employment and careers after our programmes will be, and that information helps both the Department and future students. More about the survey at www.eurograduate.hr."
-  }
-},
   {
     "id": 10,
     "slug": {
