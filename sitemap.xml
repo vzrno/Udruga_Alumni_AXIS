@@ -130,6 +130,22 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://alumniaxis-st.hr/en/privacy.html"/>
   </url>
   <url>
+    <loc>https://alumniaxis-st.hr/novosti/odrzan-okrugli-stol-buducnost-studija-racunovodstva-financija.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://alumniaxis-st.hr/novosti/odrzan-okrugli-stol-buducnost-studija-racunovodstva-financija.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alumniaxis-st.hr/en/news/round-table-future-accounting-finance-programmes-held.html"/>
+  </url>
+  <url>
+    <loc>https://alumniaxis-st.hr/en/news/round-table-future-accounting-finance-programmes-held.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://alumniaxis-st.hr/novosti/odrzan-okrugli-stol-buducnost-studija-racunovodstva-financija.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alumniaxis-st.hr/en/news/round-table-future-accounting-finance-programmes-held.html"/>
+  </url>
+  <url>
     <loc>https://alumniaxis-st.hr/novosti/zapoceo-projekt-cekap-centar-karijera-prakse.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>yearly</changefreq>
@@ -320,6 +336,22 @@
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="hr" href="https://alumniaxis-st.hr/novosti/osnivacka-skupstina-udruge-alumni-axis-split.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://alumniaxis-st.hr/en/news/founding-assembly-alumni-axis-split.html"/>
+  </url>
+  <url>
+    <loc>https://alumniaxis-st.hr/dogadanja/okrugli-stol-buducnost-studija-racunovodstva-financija.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://alumniaxis-st.hr/dogadanja/okrugli-stol-buducnost-studija-racunovodstva-financija.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alumniaxis-st.hr/en/events/round-table-future-accounting-finance-programmes.html"/>
+  </url>
+  <url>
+    <loc>https://alumniaxis-st.hr/en/events/round-table-future-accounting-finance-programmes.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://alumniaxis-st.hr/dogadanja/okrugli-stol-buducnost-studija-racunovodstva-financija.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alumniaxis-st.hr/en/events/round-table-future-accounting-finance-programmes.html"/>
   </url>
   <url>
     <loc>https://alumniaxis-st.hr/dogadanja/karijera-nakon-studiranja-sveucilisnom-odjelu-strucne.html</loc>

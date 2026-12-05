@@ -1,5 +1,37 @@
 [
   {
+    "id": 14,
+    "slug": {
+      "hr": "odrzan-okrugli-stol-buducnost-studija-racunovodstva-financija",
+      "en": "round-table-future-accounting-finance-programmes-held"
+    },
+    "date": "2026-12-02",
+    "time": "14:00",
+    "image": "images/udruga/fakultet.webp",
+    "title": {
+      "hr": "Održan okrugli stol o budućnosti studija Računovodstva i financija",
+      "en": "Round table held on the future of the Accounting and Finance programmes"
+    },
+    "location": {
+      "hr": "Split, Kopilica 21, vijećnica Odjela",
+      "en": "Split, Kopilica 21, Department council hall"
+    },
+    "tags": {
+      "hr": [
+        "okrugli stol",
+        "računovodstvo i financije"
+      ],
+      "en": [
+        "round table",
+        "accounting and finance"
+      ]
+    },
+    "description": {
+      "hr": "U srijedu, 2. prosinca 2026., u vijećnici Sveučilišnog odjela za stručne studije održan je okrugli stol „Zajedno oblikujmo budućnost studija Računovodstva i financija”. Organizirao ga je Odsjek za računovodstvo i financije, a okupio je predstavnike gospodarstva.\n\nTema su bile predložene izmjene prijediplomskog i diplomskog studija Računovodstva i financija. Cilj rasprave bio je studijske programe i ishode učenja još bolje uskladiti s potrebama tržišta rada, osobito u vezi sa znanjima, vještinama i kompetencijama koje poslodavci očekuju u vremenu digitalizacije poslovanja i novih tehnologija.\n\nGovorilo se i o jačanju suradnje Odsjeka i gospodarstva kroz gostujuća predavanja stručnjaka iz prakse, studentske prakse, stručne posjete i cjeloživotno obrazovanje.\n\nNa okruglom stolu sudjelovala je i Udruga Alumni AXIS Split. Iskustva bivših studenata koji danas rade u struci važan su doprinos razvoju studija, pa zahvaljujemo Odsjeku na pozivu.",
+      "en": "On Wednesday, 2 December 2026, the council hall of the University Department of Professional Studies hosted the round table “Shaping the future of the Accounting and Finance programmes together”. It was organised by the Accounting and Finance Section and brought together representatives of the business community.\n\nThe discussion focused on the proposed changes to the undergraduate and graduate Accounting and Finance programmes. The aim was to align the programmes and learning outcomes even more closely with the needs of the labour market, especially the knowledge, skills and competences employers expect at a time of digital business and new technologies.\n\nParticipants also discussed stronger cooperation between the Section and employers through guest lectures by practitioners, student internships, study visits and lifelong learning.\n\nAlumni AXIS Split also took part in the round table. The experience of former students now working in the profession is a valuable contribution to developing the programmes, and we thank the Section for the invitation."
+    }
+  },
+  {
     "id": 13,
     "slug": {
       "hr": "zapoceo-projekt-cekap-centar-karijera-prakse",

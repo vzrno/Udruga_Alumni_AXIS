@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Alumni AXIS Split//Web//HR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:event-4@alumniaxis-st.hr
+DTSTAMP:20261202T000000Z
+DTSTART:20261202T130000Z
+DTEND:20261202T150000Z
+SUMMARY:Okrugli stol „Zajedno oblikujmo budućnost studija Računovodstva
+  i financija”
+LOCATION:Split\, Kopilica 21\, vijećnica Odjela
+DESCRIPTION:Okrugli stol Odsjeka za računovodstvo i financije Sveučilišn
+ og odjela za stručne studije s predstavnicima gospodarstva. Kroz otvorenu
+  raspravu razmatraju se predložene izmjene prijediplomskog i diplomskog s
+ tudija Računovodstva i financija\, s ciljem da se studijski programi i is
+ hodi učenja dodatno usklade s potrebama tržišta rada.\n\nhttps://alumni
+ axis-st.hr/dogadanja/okrugli-stol-buducnost-studija-racunovodstva-financij
+ a.html
+URL:https://alumniaxis-st.hr/dogadanja/okrugli-stol-buducnost-studija-racun
+ ovodstva-financija.html
+END:VEVENT
+END:VCALENDAR

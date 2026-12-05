@@ -1,5 +1,41 @@
 [
   {
+    "id": 4,
+    "slug": {
+      "hr": "okrugli-stol-buducnost-studija-racunovodstva-financija",
+      "en": "round-table-future-accounting-finance-programmes"
+    },
+    "date": "2026-12-02",
+    "time": "14:00",
+    "image": "images/udruga/fakultet.webp",
+    "title": {
+      "hr": "Okrugli stol „Zajedno oblikujmo budućnost studija Računovodstva i financija”",
+      "en": "Round table “Shaping the future of the Accounting and Finance programmes together”"
+    },
+    "location": {
+      "hr": "Split, Kopilica 21, vijećnica Odjela",
+      "en": "Split, Kopilica 21, Department council hall"
+    },
+    "description": {
+      "hr": "Okrugli stol Odsjeka za računovodstvo i financije Sveučilišnog odjela za stručne studije s predstavnicima gospodarstva. Kroz otvorenu raspravu razmatraju se predložene izmjene prijediplomskog i diplomskog studija Računovodstva i financija, s ciljem da se studijski programi i ishodi učenja dodatno usklade s potrebama tržišta rada.",
+      "en": "A round table held by the Accounting and Finance Section of the University Department of Professional Studies with representatives of the business community. An open discussion of the proposed changes to the undergraduate and graduate Accounting and Finance programmes, aimed at aligning the programmes and learning outcomes more closely with the needs of the labour market."
+    },
+    "highlights": {
+      "hr": [
+        "Predložene izmjene prijediplomskog i diplomskog studija",
+        "Znanja i vještine koje poslodavci očekuju od budućih stručnjaka",
+        "Digitalizacija poslovanja i nove tehnologije",
+        "Gostujuća predavanja, stručne prakse i stručne posjete"
+      ],
+      "en": [
+        "Proposed changes to the undergraduate and graduate programmes",
+        "Knowledge and skills employers expect from future professionals",
+        "Digital business and new technologies",
+        "Guest lectures, internships and study visits"
+      ]
+    }
+  },
+  {
     "id": 1,
     "slug": {
       "hr": "karijera-nakon-studiranja-sveucilisnom-odjelu-strucne",
